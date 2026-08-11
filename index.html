@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моей любимой ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #1a1118;
+            font-family: 'Georgia', serif;
+            color: #fff;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(4px);
+            padding: 40px;
+            border-radius: 40px;
+            max-width: 700px;
+            width: 100%;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.7);
+            border: 1px solid rgba(255, 182, 193, 0.2);
+        }
+
+        h1 {
+            font-size: 2.5em;
+            color: #ffb6c1;
+            text-shadow: 0 0 20px rgba(255, 182, 193, 0.4);
+            margin-bottom: 30px;
+        }
+
+        /* ВОТ ЗДЕСЬ КРУЖОК ДЛЯ ФОТО */
+        .photo-circle {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%; /* Это делает круг */
+            overflow: hidden; /* Это обрезает края картинки по кругу */
+            margin: 0 auto 30px auto;
+            border: 5px solid #ffb6c1;
+            box-shadow: 0 0 40px rgba(255, 182, 193, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .photo-circle:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 60px rgba(255, 182, 193, 0.6);
+        }
+
+        .photo-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Это не дает картинке растягиваться */
+        }
+
+        .compliments-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .compliment {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 12px 20px;
+            border-radius: 30px;
+            font-size: 1.1em;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            animation: float 5s infinite alternate ease-in-out;
+            transition: all 0.3s;
+        }
+
+        .compliment:nth-child(odd) { animation-duration: 4s; }
+        .compliment:nth-child(3n) { animation-duration: 6s; background: rgba(255, 182, 193, 0.1); }
+
+        .compliment:hover {
+            background: #ffb6c1;
+            color: #1a1118;
+            transform: scale(1.1);
+            box-shadow: 0 0 20px #ffb6c1;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            100% { transform: translateY(-10px); }
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-style: italic;
+            color: #ffd700;
+            font-size: 1.3em;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+        }
+
+        @media (max-width: 500px) {
+            h1 { font-size: 2em; }
+            .photo-circle { width: 180px; height: 180px; }
+            .compliment { font-size: 0.9em; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Моей единственной ❤️</h1>
+
+        <!-- ФОТО В КРУЖКЕ -->
+        <div class="photo-circle">
+            <!-- Если ваше фото лежит рядом и называется photo.jpg -->
+            <img src="photo.jpg" alt="Моя любимая девушка">
+        </div>
+
+        <div class="compliments-grid">
+            <span class="compliment">Ты — мой свет ✨</span>
+            <span class="compliment">Твоя улыбка сводит с ума 😍</span>
+            <span class="compliment">Ты ослепительно красивая</span>
+            <span class="compliment">С тобой я чувствую себя дома 🏡</span>
+            <span class="compliment">Ты — лучшая</span>
+            <span class="compliment">Твой голос — музыка 🎶</span>
+            <span class="compliment">Ты даришь мне вдохновение</span>
+            <span class="compliment">Твои глаза — бездна 💫</span>
+            <span class="compliment">Ты безупречна</span>
+            <span class="compliment">Я твой навсегда</span>
+            <span class="compliment">С тобой время летит</span>
+            <span class="compliment">Ты — мое чудо</span>
+            <span class="compliment">Ты нежная и сильная</span>
+            <span class="compliment">Обожаю тебя 💋</span>
+            <span class="compliment">Ты — причина моей улыбки</span>
+            <span class="compliment">Ты моя королева 👑</span>
+            <span class="compliment">Спасибо, что ты есть</span>
+            <span class="compliment">Ты — любовь всей моей жизни</span>
+        </div>
+
+        <div class="footer">
+            Люблю тебя бесконечно ❤️
+        </div>
+    </div>
+
+</body>
+</html>
